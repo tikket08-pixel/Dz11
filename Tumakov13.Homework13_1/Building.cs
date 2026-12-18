@@ -3,7 +3,7 @@ using Tumakov14.Attributes;
 
 namespace Tumakov13.Homework13_1
 {
-    [DeveloperOrganization("Кирилл", "ТУСУР")]
+    [DeveloperOrganization("Кирилл", "ШМЯНДЕКС")]
     public class Building
     {
         private static int _lastId = 0;
