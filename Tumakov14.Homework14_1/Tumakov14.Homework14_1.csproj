@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Tumakov14.Homework14_1</RootNamespace>
+    <AssemblyName>Tumakov14.Homework14_1</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Tumakov13.Homework13_1\Tumakov13.Homework13_1.csproj" />
+    <ProjectReference Include="..\Tumakov14.Attributes\Tumakov14.Attributes.csproj" />
+  </ItemGroup>
+
+</Project>
